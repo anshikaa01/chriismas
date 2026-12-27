@@ -49,3 +49,45 @@ button {
 #tree.placing .gift {
     pointer-events: none;
 }
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: url("cursor.png"), auto;
+}
+#picker input:checked + img {
+    border-color: rgb(145, 255, 191);
+    background: transparent;
+}
+dialog {
+    max-width: 350px;
+    padding: 20px;
+    border-radius: 16px;
+    text-align: left;
+}
+input[type="text"],
+textarea {
+    width: 100%;
+padding: 8px;
+    border-radius: 4px;
+    margin-top: 4px;
+    
+}
+.note {
+    font-size: 12px;
+}
+
+
+    
