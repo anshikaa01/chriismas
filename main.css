@@ -88,6 +88,11 @@ padding: 8px;
 .note {
     font-size: 12px;
 }
+.gift {
+    width: 56px;
+    height:auto;
+    image-rendering: pixelated;
+}
 
 
     
