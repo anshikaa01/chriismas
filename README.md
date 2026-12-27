@@ -1,7 +1,7 @@
-#My tree
+# My tree
 An interactive tree webpage where your friends can decorate it with messages!
 
-##Features
+## Features
 - leave a gift
 - custom notes
 
